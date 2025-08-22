@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <script src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+  <script>
+emailjs.init("d2cvzBzD-aheN_VzI"); // هنا حط USER ID ديالك من EmailJS
+
+function sendConfirmation() {
+  emailjs.send("service_2urs0yp", "template_wioz4hd", {
+    to_email: "ilydser56@gmail.com",  // البريد الإلكتروني ديال المستلم
+    message: "شكرا على طلبك، تم تأكيده بنجاح."
+  })
+  .then(function(response) {
+    alert("✅ تم إرسال التأكيد بنجاح!");
+  }, function(error) {
+    alert("❌ خطأ في الإرسال: " + JSON.stringify(error));
+  });
+}
+
+</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تأكيد الطلب - DasmaPara</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      color: #333;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      direction: rtl;
+      transition: transform 0.3s ease;
+    }
+    .form-container:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 45px rgba(0,0,0,0.3);
+    }
+
+    .form-container h1 {
+      font-weight: 700;
+      font-size: 28px;
+      color: #2575fc;
+      margin-bottom: 25px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .form-container h1 i {
+      font-size: 34px;
+      color: #f39c12;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-top: 10px;
+    }
+
+    label {
+      font-weight: 600;
+      color: #444;
+      text-align: right;
+      font-size: 16px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    textarea {
+      padding: 14px 16px;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      font-size: 16px;
+      transition: border-color 0.3s ease;
+      resize: vertical;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    input[type="text"]:focus,
+    input[type="tel"]:focus,
+    textarea:focus {
+      border-color: #2575fc;
+      outline: none;
+      box-shadow: 0 0 10px rgba(37, 117, 252, 0.6);
+    }
+
+    textarea {
+      min-height: 90px;
+      font-family: inherit;
+    }
+
+    button {
+      background: #2575fc;
+      color: white;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: 700;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 6px 12px rgba(37, 117, 252, 0.5);
+    }
+
+    button:hover {
+      background: #1a52c5;
+      box-shadow: 0 8px 20px rgba(26, 82, 197, 0.7);
+    }
+
+    button i {
+      font-size: 22px;
+    }
+
+    @media (max-width: 480px) {
+      .form-container {
+        padding: 30px 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h1><i class="fas fa-box"></i> تأكيد الطلب</h1>
+    <form action="#" method="GET" class="order-form" id="orderForm">
+      <label for="name">الاسم الكامل:</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="ادخل اسمك الكامل"
+        required
+      />
+
+      <label for="phone">رقم الهاتف:</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="ادخل رقم هاتفك"
+        required
+      />
+
+      <label for="address">العنوان الكامل:</label>
+      <textarea
+        id="address"
+        name="address"
+        rows="4"
+        placeholder="ادخل عنوانك بالتفصيل"
+        required
+      ></textarea>
+
+      <button type="submit">
+        <i class="fas fa-check-circle"></i> تأكيد الطلب
+      </button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+      e.preventDefault(); // منع الإرسال التقليدي
+      // هنا تقدر تضيف تحقق من صحة البيانات إذا بغيتي
+      window.location.href = 'merci.html'; // تحويل مباشر لصفحة الشكر
+    });
+  </script>
+</body>
+</html>
+

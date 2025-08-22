@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>قائمة الطلبات</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      padding: 20px;
+      background: #f0f0f0;
+      direction: rtl;
+    }
+    .order {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>قائمة الطلبات</h1>
+  <div id="ordersList"></div>
+
+  <script>
+    const orders = JSON.parse(localStorage.getItem('orders')) || [];
+    const container = document.getElementById('ordersList');
+
+    if (orders.length === 0) {
+      container.innerHTML = "<p>لا توجد طلبات حالياً</p>";
+    } else {
+      orders.forEach((order, i) => {
+        container.innerHTML += `
+          <div class="order">
+            <h3>طلب رقم ${i + 1}</h3>
+            <p><strong>الاسم:</strong> ${order.name}</p>
+            <p><strong>رقم الهاتف:</strong> ${order.phone}</p>
+            <p><strong>العنوان:</strong> ${order.address}</p>
+          </div>
+        `;
+      });
+    }
+  </script>
+</body>
+</html>

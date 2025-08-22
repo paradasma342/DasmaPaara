@@ -1,0 +1,393 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* Style général du menu */
+nav {
+  background-color: #12ff75;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+
+    box-shadow: 0 4px 8px rgba(2, 95, 41, 0.5);
+  }
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* Liste horizontale */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px; /* espace entre les éléments */
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+/* Liens du menu */
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 400;
+  font-size: 12px;
+  transition: color 0.3s ease;
+}
+
+/* Changement de couleur au survol */
+nav ul li a:hover {
+  color: #00aaff;
+}
+
+/* Optionnel : pour centrer verticalement le menu */
+nav ul li {
+  display: flex;
+  align-items: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.navbar{
+    display: flex;
+}
+
+
+/* ===== HEADER ===== */
+.banner {
+    background-color: rgb(2, 255, 116);
+    color: rgb(241, 237, 237);
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    gap: 25px;
+}
+
+.logo img {
+    height: 100px;
+    width: auto;
+}
+
+.banner-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ===== MAIN ===== */
+main {
+    padding: 40px 20px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 26px;
+}
+
+/* ===== PRODUCTS GRID ===== */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    position: relative;
+    text-align: center;
+    transition: transform 0.2s ease;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3 ease;
+}
+
+.product-card img:hover {
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.3);
+}
+
+.product-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.price {
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 10px;
+}
+
+.sale-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff00aa;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+.logo img{
+    width: 110px;
+    height: auto;
+}
+
+.phone {
+  font-size: 12px;         /* صغّر الحجم */
+  font-weight: 500;        /* خفيف */
+  color: #000000;          /* كحل - واضح */
+  font-family: Arial, sans-serif; /* خط واضح */
+}
+
+.form-page {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-page h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #00aa55;
+}
+
+.order-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.order-form input,
+.order-form textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.order-form .btn-add {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
+  color: gold;
+}
+
+.rating-number {
+  color: #333;
+  font-weight: bold;
+  font-size: 14px;
+}
+.btn-confirm {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ff0080;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.btn-confirm:hover {
+  background-color: #c506a5;
+}
+.stars {
+  display: flex;
+  align-items: center;
+  gap: 4px; /* المسافة بين النجوم */
+  margin-bottom: 10px; /* مسافة تحت النجوم قبل الزر */
+}
+
+.stars span {
+  font-size: 18px; /* حجم النجوم */
+  color: gold;
+}
+
+.stars span:last-child {
+  color: #333; /* لون الرقم */
+  font-size: 14px;
+  margin-left: 6px;
+}
+.order-confirmation {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  color: #333;
+}
+
+.order-confirmation h2 {
+  text-align: center;
+  color: #2c9f45; /* لون أخضر */
+  margin-bottom: 20px;
+}
+
+.order-confirmation label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.order-confirmation input,
+.order-confirmation textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  resize: vertical;
+  transition: border-color 0.3s;
+}
+
+.order-confirmation input:focus,
+.order-confirmation textarea:focus {
+  border-color: #2c9f45;
+  outline: none;
+}
+
+.order-confirmation button {
+  width: 100%;
+  background-color: #e6007e; /* لون وردي قوي */
+  color: white;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 17px;
+  transition: background-color 0.3s;
+}
+
+.order-confirmation button:hover {
+  background-color: #c3006a;
+}
+
+/* هيدر التنقل مع زر "اتصل بنا" */
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* زر اتصل بنا */
+.btn-contact {
+    background-color: #27ae60;
+    padding: 8px 18px;
+    border-radius: 25px;
+    color: white !important;
+    font-weight: 600;
+}
+
+/* قسم الاتصال */
+.contact-section {
+    background: white;
+    padding: 30px 25px;
+    margin: 40px auto 80px;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* عنوان القسم */
+.section-title {
+    text-align: center;
+    color: #27ae60;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+/* الفورم */
+.contact-form label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #27ae60;
+    box-shadow: 0 0 6px #27ae60aa;
+}
+
+.btn-submit {
+    width: 100%;
+    background-color: #27ae60;
+    border: none;
+    padding: 14px 0;
+    border-radius: 30px;
+    color: white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #2ecc71;
+}
